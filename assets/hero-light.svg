@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="324" viewBox="0 0 880 324" fill="none" role="img" aria-label="Eladio Mejias, Ingeniero de Producto.">
+    <defs>
+      <clipPath id="clip"><rect width="880" height="324" rx="16"/></clipPath>
+      <radialGradient id="glowBase" cx="90" cy="364" r="480" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#222" stop-opacity="0.1"/>
+        <stop offset="1" stop-color="#222" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="glowAccent" cx="760" cy="-40" r="400" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#fc218e" stop-opacity="0.09"/>
+        <stop offset="1" stop-color="#fc218e" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <g clip-path="url(#clip)">
+      <rect width="880" height="324" fill="#ffffff"/>
+      <rect width="880" height="324" fill="url(#glowBase)"/>
+      <rect width="880" height="324" fill="url(#glowAccent)"/>
+    </g>
+    <rect x="0.5" y="0.5" width="879" height="323" rx="16" fill="none" stroke="#e4e4e7"/>
+    
+    <text x="28" y="124" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="45" font-weight="600" fill="#09090b" text-anchor="start" letter-spacing="-1.4">Eladio Mejias</text>
+    <text x="28" y="154" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#27272a" text-anchor="start" letter-spacing="-0.2">Ingeniero de Producto</text>
+    <text x="28" y="187" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#71717a" text-anchor="start">Especialista en el diseño, desarrollo e implementación de</text><text x="28" y="209" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#71717a" text-anchor="start">aplicativos web con las nuevas tecnologías.</text>
+    <line x1="178" y1="256" x2="178" y2="300" stroke="#e4e4e7"/>
+    <line x1="382" y1="256" x2="382" y2="300" stroke="#e4e4e7"/>
+    
+      <text x="28" y="274" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#09090b" text-anchor="start" letter-spacing="-0.2">8+ años</text>
+      <text x="28" y="292" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#71717a" text-anchor="start">de experiencia</text>
+      <text x="208" y="274" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#09090b" text-anchor="start" letter-spacing="-0.2">JavaScript · .NET</text>
+      <text x="208" y="292" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#71717a" text-anchor="start">stack principal</text>
+      <text x="408" y="274" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#09090b" text-anchor="start" letter-spacing="-0.2">Supervisor TI</text>
+      <text x="408" y="292" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#71717a" text-anchor="start">rol actual</text>
+    <rect x="588.5" y="84.5" width="263" height="211" rx="12" fill="#fafafa" stroke="#e4e4e7"/><text x="608" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#71717a" text-anchor="start" letter-spacing="1.3">MI MÉTODO</text><text x="832" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#a1a1aa" text-anchor="end">05</text><text x="608" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#a1a1aa" text-anchor="start">01</text><text x="636" y="142" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="450" fill="#27272a" text-anchor="start">Analiza</text><line x1="608" y1="154" x2="832" y2="154" stroke="#e4e4e7"/><text x="608" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#a1a1aa" text-anchor="start">02</text><text x="636" y="172" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="450" fill="#27272a" text-anchor="start">Diseña</text><line x1="608" y1="184" x2="832" y2="184" stroke="#e4e4e7"/><text x="608" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#a1a1aa" text-anchor="start">03</text><text x="636" y="202" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="450" fill="#27272a" text-anchor="start">Desarrolla</text><line x1="608" y1="214" x2="832" y2="214" stroke="#e4e4e7"/><text x="608" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#a1a1aa" text-anchor="start">04</text><text x="636" y="232" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="450" fill="#27272a" text-anchor="start">Prueba</text><line x1="608" y1="244" x2="832" y2="244" stroke="#e4e4e7"/><text x="608" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#a1a1aa" text-anchor="start">05</text><text x="636" y="262" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="450" fill="#fc218e" text-anchor="start">Implementa</text>
+  </svg>

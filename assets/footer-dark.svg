@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="60" viewBox="0 0 880 60" fill="none" role="img" aria-label="Eladio Mejias - eladiomejias.xyz">
+    <line x1="0" y1="0.5" x2="880" y2="0.5" stroke="#27272a"/>
+    <text x="0" y="36" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#a1a1aa" text-anchor="start">© Eladio Mejias</text>
+    <text x="440" y="36" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#71717a" text-anchor="middle">Ingeniero de Producto</text>
+    <text x="880" y="36" font-family="Inter, Geist, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a1a1aa" text-anchor="end">eladiomejias.xyz</text>
+    <g transform="translate(768 27) scale(0.4583333333333333)" fill="none" stroke="#71717a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></g>
+  </svg>
